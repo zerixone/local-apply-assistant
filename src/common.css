@@ -1,0 +1,28 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@source '../entrypoints';
+:root{font:15px/1.55 Inter,"Microsoft YaHei UI","PingFang SC",sans-serif;color:#111f3e;background:#f1f6ff;--blue:#0866fa;--text:#0c1936;--muted:#60718e;--line:#dce6f7}
+body{margin:0;font-size:15px;font-family:inherit;color:inherit}
+*,*:before,*:after{box-sizing:border-box}
+button,input,textarea,select{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+button:hover:not(:disabled){filter:brightness(.94)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #548cff66;outline-offset:3px}
+svg{flex-shrink:0;vertical-align:middle}
+.brand{gap:11px;font-weight:750;font-size:23px;letter-spacing:.01em;color:#091938;white-space:nowrap}
+.toast{position:fixed;z-index:20000;bottom:20px;left:50%;transform:translateX(-50%);background:#13284b;color:white;padding:10px 16px;border-radius:12px;box-shadow:0 5px 20px #10356d23;font-size:14px;width:max-content;max-width:92vw;overflow-wrap:anywhere}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;background:white;box-shadow:0 2px 3px #15295308;border:1px solid #c8d5eb;border-radius:9px;font-weight:550;min-height:39px;padding:7px 15px;white-space:nowrap}
+.btn.main{background:#0866fa;color:white;border-color:#0866fa}
+.btn.red,.red{color:#bb333e}
+.ctrl{background:#fff;border-radius:8px;border:1px solid #c9d5e8;min-width:0;width:100%;padding:9px 12px;font-size:14px;min-height:40px;}
+.ctrl:focus{outline:0;box-shadow:0 0 0 3px #0866fa1a;border-color:#1671fa}
+.link{color:#0963ea;display:inline-flex;align-items:center;gap:5px;text-decoration:none}
+.link:hover{text-decoration:underline}
+.card{background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 14px #183f7808;min-width:0}
+.subtle{color:var(--muted);font-size:14px}
+.wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.spread{display:flex;align-items:center;justify-content:space-between;gap:10px}
+input[type=checkbox]{width:17px;height:17px;accent-color:#0767fd;vertical-align:middle;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){button,a{transition:filter .15s,background-color .15s}}

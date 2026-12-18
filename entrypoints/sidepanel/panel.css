@@ -1,0 +1,59 @@
+body{background:linear-gradient(#e1efff 0,#f0f6ff 85vh) fixed;font-size:14px;min-height:100vh}
+.panel-header{position:sticky;top:0;background:#fff;box-shadow:0 1px 7px #23487514;padding:14px 18px;z-index:5}
+.panel-header .brand{font-size:19px;gap:8px}
+.brand img{width:30px}
+.settings{color:#45526b;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:6px}
+.settings:hover{background:#eaf3ff}
+.side{padding:18px 16px 20px;max-width:640px;margin:auto}
+.side .job{padding:5px 65px 16px 2px;position:relative}
+.trail{position:absolute;top:0;right:0;width:23%;max-width:105px}
+.side .preflight h2{margin-bottom:10px}
+.side .preflight .link{font-size:13px}
+.side .tiny.starttip{margin:10px auto 24px;text-align:center}
+.job h1{font-size:clamp(18px,5vw,23px);margin:0;color:#0c1c3b;overflow-wrap:anywhere;max-width:90%}
+.job p{font-size:13px;color:#60718e;margin:4px 0;overflow-wrap:anywhere}
+.side .card{padding:16px;margin:14px 0;border-radius:13px;box-shadow:0 3px 9px #293d6608}
+.side .ctrl{min-height:37px;font-size:14px;padding:7px 9px;}
+.side select{white-space:nowrap;text-overflow:ellipsis}
+.side .dual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:9px}
+.side .btn{font-size:14px;gap:6px}
+.side .primary{width:100%;font-size:16px;min-height:45px;box-shadow:0 3px 8px #0066fe24}
+.side h2{font-size:17px;display:flex;align-items:center;gap:9px;margin:0;color:#0d2040}
+.side h3{font-size:15px;margin:0}
+.side .subtle{font-size:13px}
+.side .counter{display:inline-flex;align-items:center;justify-content:center;color:#065cf4;background:#e1edff;border-radius:22px;font-size:13px;padding:1px 9px}
+.side .bar{height:8px;background:#eaf0f8;border-radius:20px;margin:14px 0;overflow:hidden}
+.side .bar i{background:#096bfa;display:block;height:100%;border-radius:20px;transition:width .25s}
+.side .summary{padding:10px 0;border-bottom:1px solid #edf1f9}
+.side .summary:last-child{border:0;padding-bottom:2px}
+.side .summary span{display:flex;align-items:center;gap:10px;font-weight:550}
+.side .summary em{font-style:normal;color:#5a6780;font-variant-numeric:tabular-nums}
+.side .notice{margin:12px 0;border-radius:10px;background:#e3eeff;padding:11px;color:#234674;font-size:13px;overflow-wrap:anywhere}
+.side .warn{color:#86520d;background:#fff4db}
+.side .footer{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:7px}
+.side .footer button{font-size:13px;color:#245394;display:flex;align-items:center;gap:4px}
+.side .issue{border-bottom:1px solid #e4ecf6;padding:14px 0}
+.side .issue:last-child{border-bottom:0}
+.side .issue .caption{display:flex;gap:6px;text-align:left;align-items:center;font-weight:600;overflow-wrap:anywhere;min-width:0}
+.side .issue .caption svg{color:var(--blue)}
+.side .issue .flag{color:#b76508}
+.side .issue .ctrl{margin:4px 0}
+.side .issue textarea{resize:vertical}
+.side .issue label{display:flex;align-items:center;gap:3px;white-space:nowrap;font-size:13px}
+.side .pair{display:flex;gap:9px;align-items:center;justify-content:space-between;margin-top:5px}
+.side .tiny{font-size:12px;color:#5f718a;margin:4px 0;overflow-wrap:anywhere}
+.side .actions{display:flex;gap:9px;margin-top:12px}
+.side .actions .main{flex:1}
+.side details summary{cursor:pointer;font-weight:600}
+.side .empty{padding:26px 18px;text-align:center}
+.side .empty svg{margin:4px auto 10px;color:#298aff}
+.side .file{margin-top:10px;padding:9px 0;border-top:1px solid #eef1f7}
+.side .file .ctrl{margin:6px 0}
+.side .file b{overflow-wrap:anywhere}
+.side button{text-align:center}
+.side .lookup{margin:6px 0}
+.side .mutelink{color:#566d8d;font-size:12px}
+.side .selection{display:flex;align-items:center;background:white;padding:1px 7px;gap:2px;border-radius:8px;border:1px solid #c9d5e8;min-width:0}
+.side .selection select{border:0;width:100%;background:white;min-width:0;padding:8px 0}
+.side .selection svg{color:#506383}
+@media(max-width:340px){.side{padding:12px 10px}.side .card{padding:12px}.side .btn{padding:7px 10px}.side .footer button{font-size:12px}}
